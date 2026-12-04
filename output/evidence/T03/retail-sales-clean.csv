@@ -1,0 +1,3 @@
+order_id,date,region,category,quantity,unit_price,unit_cost,returned,revenue,cost,gross_profit
+SYN-0001,2026-02-01,North,Office,2,100.0,60,0,200.0,120,80.0
+SYN-0007,2026-02-06,East,Accessories,1,100.0,60,1,0.0,0,0.0

@@ -1,0 +1,6 @@
+source_row,order_id,date,region,category,quantity,unit_price,unit_cost,returned,reason
+4,SYN-0002,2026-13-45,South,Home,1,100,60,0,invalid_date
+5,SYN-0003,01/02/2026,East,Home,1,100,60,0,invalid_date
+6,SYN-0004,2026-02-03,West,Electronics,3,,60,0,missing_unit_price
+7,SYN-0005,2026-02-04,West,Electronics,-2,100,60,0,invalid_quantity
+8,SYN-0006,2026-02-05,Central,Home,1,100,60,0,unknown_region
